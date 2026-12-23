@@ -1,0 +1,13 @@
+{"seq":0,"at":"2026-12-23T05:16:06.780Z","type":"turn/start"}
+{"seq":1,"at":"2026-12-23T05:16:06.789Z","type":"user/message","text":"看一下工作目录，然后写一个 hello.txt"}
+{"seq":2,"at":"2026-12-23T05:16:06.796Z","type":"step/start","step":0}
+{"seq":3,"at":"2026-12-23T05:16:06.803Z","type":"assistant/message","text":"我先看看工作目录，然后写文件。","toolCalls":[{"id":"call_1","name":"list_dir","args":{"path":"."}},{"id":"call_2","name":"write_file","args":{"path":"hello.txt","content":"Hello from mini harness!\n"}}]}
+{"seq":4,"at":"2026-12-23T05:16:06.810Z","type":"tool/call","toolCallId":"call_1","name":"list_dir","args":{"path":"."}}
+{"seq":5,"at":"2026-12-23T05:16:06.820Z","type":"tool/result","toolCallId":"call_1","output":{"entries":[]}}
+{"seq":6,"at":"2026-12-23T05:16:06.828Z","type":"tool/call","toolCallId":"call_2","name":"write_file","args":{"path":"hello.txt","content":"Hello from mini harness!\n"}}
+{"seq":7,"at":"2026-12-23T05:16:06.847Z","type":"tool/result","toolCallId":"call_2","output":{"ok":true,"path":"hello.txt","bytes":25}}
+{"seq":8,"at":"2026-12-23T05:16:06.854Z","type":"step/end","step":0,"reason":"tools-completed"}
+{"seq":9,"at":"2026-12-23T05:16:06.861Z","type":"step/start","step":1}
+{"seq":10,"at":"2026-12-23T05:16:06.868Z","type":"assistant/message","text":"完成。最后一条工具结果是：{\"ok\":true,\"path\":\"hello.txt\",\"bytes\":25}"}
+{"seq":11,"at":"2026-12-23T05:16:06.876Z","type":"step/end","step":1,"reason":"completed"}
+{"seq":12,"at":"2026-12-23T05:16:06.883Z","type":"turn/end","reason":"completed"}

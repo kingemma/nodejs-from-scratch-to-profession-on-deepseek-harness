@@ -1,0 +1,6 @@
+{
+  "name": "stage-3-modules",
+  "private": true,
+  "type": "module",
+  "main": "src/main.js"
+}
